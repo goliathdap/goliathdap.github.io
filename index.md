@@ -5,8 +5,9 @@ layout: default
 Here there will be a list of my projects and their applications.
 
 [Linux Permissions Lab](https://github.com/goliathdap/goliathdap.github.io/blob/main/David%20Dapper%20Google%20Cert%20Linux%20Permissions%20Lab.pdf)
-[Querying with SQL Filters Lab]
-(https://github.com/goliathdap/goliathdap.github.io/blob/main/DDapper%20Gglcert%20SQL%20Lab.pdf)
+
+[Querying with SQL Filters Lab](https://github.com/goliathdap/goliathdap.github.io/blob/c08b91dc4e0c85bcf1c5d0a0d22873ae6eea8ca1/DDapper%20Gglcert%20SQL%20Lab.pdf)
+
 There should be whitespace between paragraphs.
 
 There should be whitespace between paragraphs. We recommend including a README, or a file with information about your project.
