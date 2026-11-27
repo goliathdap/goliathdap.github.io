@@ -6,7 +6,7 @@ Here there will be a list of my projects and their applications.
 
 [Linux Permissions Lab](https://github.com/goliathdap/goliathdap.github.io/blob/main/David%20Dapper%20Google%20Cert%20Linux%20Permissions%20Lab.pdf)
 
-[Querying with SQL Filters Lab](https://github.com/goliathdap/goliathdap.github.io/blob/c08b91dc4e0c85bcf1c5d0a0d22873ae6eea8ca1/DDapper%20Gglcert%20SQL%20Lab.pdf)
+[Querying with SQL Filters Lab](https://github.com/goliathdap/goliathdap.github.io/blob/7700ae467f9698edf4e28f7682267a458d74bd48/DDapper%20%20GglCert%20SQL%20Lab.pdf)
 
 There should be whitespace between paragraphs.
 
